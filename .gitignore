@@ -1,0 +1,9 @@
+.build/
+build/
+.swiftpm/
+.DS_Store
+*.xcuserstate
+.env*
+*.pem
+*.key
+chats.json
